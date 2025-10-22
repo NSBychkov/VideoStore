@@ -1,0 +1,12 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<div class="form-section container">
+    <h1>{{ title }}</h1>
+  <form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="" type="submit">Добавить</button>
+  </form>
+</div>
+{% endblock %}
